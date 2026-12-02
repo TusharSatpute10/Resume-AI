@@ -37,7 +37,7 @@ class Settings(BaseSettings):
     # PostgreSQL
     # ─────────────────────────────────────────────────────────────
     postgres_user: str = "postgres"
-postgres_password: str
+    postgres_password: str
     postgres_host: str = "localhost"
     postgres_port: int = 5432
     postgres_db: str = "resume_ai"
@@ -45,7 +45,7 @@ postgres_password: str
     # ─────────────────────────────────────────────────────────────
     # Authentication / JWT
     # ─────────────────────────────────────────────────────────────
-jwt_secret_key: str
+    jwt_secret_key: str
     jwt_algorithm: str = "HS256"
     jwt_access_token_expire_minutes: int = 60
 

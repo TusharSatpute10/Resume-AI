@@ -36,6 +36,7 @@ class Settings(BaseSettings):
     # ─────────────────────────────────────────────────────────────
     # PostgreSQL
     # ─────────────────────────────────────────────────────────────
+    database_url: str | None = None
     postgres_user: str = "postgres"
     postgres_password: str
     postgres_host: str = "localhost"
